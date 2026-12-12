@@ -35,6 +35,7 @@ spec:
 
 | Project | What it shows |
 |---|---|
+| [photography.yahiaraslan.com](https://github.com/yoyoraso/photography.yahiaraslan.com) | A static site with a real delivery pipeline: responsive AVIF/JPEG builds, releases switched atomically with a symlink, a deploy key locked to one command, smoke tests with automatic rollback, and a hardened Ubuntu host (nginx, CSP, HSTS, UFW, fail2ban). |
 | [Terraform_EKS](https://github.com/yoyoraso/Terraform_EKS) | An EKS cluster in Terraform: VPC, security groups, and workloads deployed through the Kubernetes and Helm providers. |
 | [terraform-github-actions](https://github.com/yoyoraso/terraform-github-actions) | Terraform for an EC2 host with its VPC, subnet, routing and security groups; GitHub Actions tests, deploys and destroys it. |
 | [argocd-vault-argorollout](https://github.com/yoyoraso/argocd-vault-argorollout) | Argo CD, Vault and Argo Rollouts configured together for GitOps with progressive delivery. |
